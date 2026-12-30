@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "datetime": 1798637603,
+    "files": [
+      {
+        "filename": "lineage-24.0-20261230c-UNOFFICIAL-dby_w09.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 37,
+        "sha256": "ad618da03d11f601fb469bb34811665b6a2c75b35e7fad288bdb06a6ba2e4cb2",
+        "size": 1369261699,
+        "url": "https://github.com/Faxcon/dby_w09_ota/releases/download/lineage-24.0-20261230c/lineage-24.0-20261230c-UNOFFICIAL-dby_w09.zip"
+      }
+    ],
+    "type": "unofficial",
+    "version": "24.0"
+  }
+]
